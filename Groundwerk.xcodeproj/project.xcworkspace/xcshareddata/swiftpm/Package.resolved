@@ -43,7 +43,7 @@
       "location" : "https://github.com/sphericalwave/SetLogKit.git",
       "state" : {
         "branch" : "main",
-        "revision" : "db5f4741668d03d5ade9532b0847c56493218963"
+        "revision" : "9d962461ea73c92fda9d312427b1074d9ca46bd4"
       }
     },
     {
@@ -52,7 +52,7 @@
       "location" : "https://github.com/sphericalwave/SwKeyboard.git",
       "state" : {
         "branch" : "main",
-        "revision" : "cffdeff37527331f3a9c927d03c1026b594b43eb"
+        "revision" : "817bb743ca8d2cd51a55423c3f93b553284c3a6b"
       }
     },
     {
